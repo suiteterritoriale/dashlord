@@ -2,7 +2,7 @@
   "repository": "suitenumerique/conversations",
   "url": "https://github.com/suitenumerique/conversations",
   "branch": "main",
-  "scan_date": "2026-11-30T04:34:21.658Z",
+  "scan_date": "2026-12-01T12:24:57.591Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -75,7 +75,7 @@
       },
       "router": {
         "name": "react-router",
-        "version": "7.18.2"
+        "version": "7.18.6"
       },
       "package_manager": {
         "name": "yarn",
@@ -113,8 +113,8 @@
     ]
   },
   "release": {
-    "tag": "v0.0.29",
-    "published_at": "2026-11-15T20:44:07Z",
-    "days": 14
+    "tag": "v0.0.30",
+    "published_at": "2026-11-30T17:57:46Z",
+    "days": 0
   }
 }
