@@ -2,7 +2,7 @@
   "repository": "suitenumerique/drive",
   "url": "https://github.com/suitenumerique/drive",
   "branch": "main",
-  "scan_date": "2026-12-01T12:24:54.136Z",
+  "scan_date": "2026-12-02T18:38:10.475Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -102,7 +102,7 @@
       },
       {
         "dockerfile": "src/frontend/Dockerfile",
-        "image": "nginxinc/nginx-unprivileged:alpine3.24",
+        "image": "nginx/nginx-unprivileged:alpine3.24",
         "digest_pinned": false,
         "stage": "frontend-production"
       }
@@ -111,6 +111,6 @@
   "release": {
     "tag": "v1.1.1",
     "published_at": "2026-11-23T17:42:48Z",
-    "days": 7
+    "days": 9
   }
 }

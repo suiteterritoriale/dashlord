@@ -2,7 +2,7 @@
   "repository": "suitenumerique/conversations",
   "url": "https://github.com/suitenumerique/conversations",
   "branch": "main",
-  "scan_date": "2026-12-01T12:24:57.591Z",
+  "scan_date": "2026-12-02T18:38:15.004Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -106,15 +106,15 @@
       },
       {
         "dockerfile": "src/frontend/Dockerfile",
-        "image": "nginxinc/nginx-unprivileged:alpine3.22",
+        "image": "nginx/nginx-unprivileged:alpine3.24",
         "digest_pinned": false,
         "stage": "frontend-production"
       }
     ]
   },
   "release": {
-    "tag": "v0.0.30",
-    "published_at": "2026-11-30T17:57:46Z",
+    "tag": "v0.0.31",
+    "published_at": "2026-12-01T21:08:42Z",
     "days": 0
   }
 }
