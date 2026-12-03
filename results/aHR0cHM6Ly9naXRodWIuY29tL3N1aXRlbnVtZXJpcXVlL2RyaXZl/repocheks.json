@@ -2,7 +2,7 @@
   "repository": "suitenumerique/drive",
   "url": "https://github.com/suitenumerique/drive",
   "branch": "main",
-  "scan_date": "2026-12-02T18:38:10.475Z",
+  "scan_date": "2026-12-03T22:21:53.910Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -49,8 +49,8 @@
   ],
   "dependencies": {
     "python": {
-      "django": "5.2.17",
-      "django-lasuite": "0.1.0",
+      "django": "5.2.20",
+      "django-lasuite": "1.0.0",
       "package_manager": {
         "name": "uv",
         "version": "0.13.4"
@@ -111,6 +111,6 @@
   "release": {
     "tag": "v1.1.1",
     "published_at": "2026-11-23T17:42:48Z",
-    "days": 9
+    "days": 10
   }
 }

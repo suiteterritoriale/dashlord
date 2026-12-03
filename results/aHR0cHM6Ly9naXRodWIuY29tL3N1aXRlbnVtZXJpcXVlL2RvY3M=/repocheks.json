@@ -2,7 +2,7 @@
   "repository": "suitenumerique/docs",
   "url": "https://github.com/suitenumerique/docs",
   "branch": "main",
-  "scan_date": "2026-12-02T18:38:19.123Z",
+  "scan_date": "2026-12-03T22:21:57.920Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -54,7 +54,7 @@
   ],
   "dependencies": {
     "python": {
-      "django": "5.2.17",
+      "django": "5.2.20",
       "django-lasuite": "1.2.0",
       "package_manager": {
         "name": "uv",
@@ -116,6 +116,6 @@
   "release": {
     "tag": "v6.1.1",
     "published_at": "2026-11-26T19:08:39Z",
-    "days": 5
+    "days": 7
   }
 }
