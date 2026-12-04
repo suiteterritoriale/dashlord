@@ -31,7 +31,7 @@
       "repository": "suitenumerique/messages",
       "url": "https://github.com/suitenumerique/messages",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:52.200Z",
+      "scan_date": "2026-12-04T11:42:17.529Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -183,7 +183,7 @@
       "repository": "suitenumerique/calendars",
       "url": "https://github.com/suitenumerique/calendars",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:53.054Z",
+      "scan_date": "2026-12-04T11:42:18.521Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -334,7 +334,7 @@
       "repository": "suitenumerique/drive",
       "url": "https://github.com/suitenumerique/drive",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:53.910Z",
+      "scan_date": "2026-12-04T11:42:19.452Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -480,7 +480,7 @@
       "repository": "suitenumerique/transfers",
       "url": "https://github.com/suitenumerique/transfers",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:54.425Z",
+      "scan_date": "2026-12-04T11:42:20.064Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -643,7 +643,7 @@
       "repository": "suiteterritoriale/deploycenter",
       "url": "https://github.com/suiteterritoriale/deploycenter",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:55.106Z",
+      "scan_date": "2026-12-04T11:42:21.107Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -806,7 +806,7 @@
       "repository": "suitenumerique/file-scanner",
       "url": "https://github.com/suitenumerique/file-scanner",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:55.555Z",
+      "scan_date": "2026-12-04T11:42:21.621Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -870,7 +870,7 @@
       "release": {
         "tag": "v0.6.0",
         "published_at": "2026-12-02T10:13:32Z",
-        "days": 1
+        "days": 2
       }
     },
     "summary": {}
@@ -907,7 +907,7 @@
       "repository": "suitenumerique/conversations",
       "url": "https://github.com/suitenumerique/conversations",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:56.392Z",
+      "scan_date": "2026-12-04T11:42:22.503Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1057,7 +1057,7 @@
       "repository": "suitenumerique/docs",
       "url": "https://github.com/suitenumerique/docs",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:57.920Z",
+      "scan_date": "2026-12-04T11:42:24.184Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1208,7 +1208,7 @@
       "repository": "suitenumerique/meet",
       "url": "https://github.com/suitenumerique/meet",
       "branch": "main",
-      "scan_date": "2026-12-03T22:21:59.307Z",
+      "scan_date": "2026-12-04T11:42:25.829Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1305,7 +1305,7 @@
       "release": {
         "tag": "v1.38.0",
         "published_at": "2026-11-26T11:17:36Z",
-        "days": 7
+        "days": 8
       }
     },
     "summary": {}
@@ -1342,7 +1342,7 @@
       "repository": "suitenumerique/projects",
       "url": "https://github.com/suitenumerique/projects",
       "branch": "main",
-      "scan_date": "2026-12-03T22:22:00.302Z",
+      "scan_date": "2026-12-04T11:42:26.950Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1456,7 +1456,7 @@
       "repository": "suiteterritoriale/home",
       "url": "https://github.com/suiteterritoriale/home",
       "branch": "main",
-      "scan_date": "2026-12-03T22:22:03.691Z",
+      "scan_date": "2026-12-04T11:42:30.786Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1568,7 +1568,7 @@
       "repository": "suiteterritoriale/helpcenter",
       "url": "https://github.com/suiteterritoriale/helpcenter",
       "branch": "main",
-      "scan_date": "2026-12-03T22:22:04.175Z",
+      "scan_date": "2026-12-04T11:42:31.338Z",
       "error": null,
       "security_md": {
         "present": true,
