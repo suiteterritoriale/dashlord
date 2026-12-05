@@ -2,7 +2,7 @@
   "repository": "suiteterritoriale/deploycenter",
   "url": "https://github.com/suiteterritoriale/deploycenter",
   "branch": "main",
-  "scan_date": "2026-12-04T11:42:21.107Z",
+  "scan_date": "2026-12-05T04:47:04.815Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -61,7 +61,7 @@
   ],
   "dependencies": {
     "python": {
-      "django": "5.2.18",
+      "django": "5.2.20",
       "package_manager": {
         "name": "uv",
         "version": null
