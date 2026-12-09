@@ -2,7 +2,7 @@
   "repository": "suitenumerique/conversations",
   "url": "https://github.com/suitenumerique/conversations",
   "branch": "main",
-  "scan_date": "2026-12-08T08:42:31.636Z",
+  "scan_date": "2026-12-09T08:02:13.774Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -115,6 +115,6 @@
   "release": {
     "tag": "v0.0.31",
     "published_at": "2026-12-01T21:08:42Z",
-    "days": 6
+    "days": 7
   }
 }

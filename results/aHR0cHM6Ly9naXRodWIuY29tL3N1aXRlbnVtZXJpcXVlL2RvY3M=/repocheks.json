@@ -2,7 +2,7 @@
   "repository": "suitenumerique/docs",
   "url": "https://github.com/suitenumerique/docs",
   "branch": "main",
-  "scan_date": "2026-12-08T08:42:33.135Z",
+  "scan_date": "2026-12-09T08:02:15.924Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -33,7 +33,7 @@
     "dockerfile": "src/frontend/Dockerfile",
     "caddy": false,
     "server": "nginx",
-    "entrypoint": "ENTRYPOINT [ \"/usr/local/bin/entrypoint\" ]",
+    "entrypoint": "ENTRYPOINT [ \"/usr/local/bin/entrypoint\", \"/docker-entrypoint.sh\" ]",
     "distroless": {
       "supported": false,
       "images": []
@@ -116,6 +116,6 @@
   "release": {
     "tag": "v6.1.1",
     "published_at": "2026-11-26T19:08:39Z",
-    "days": 11
+    "days": 12
   }
 }

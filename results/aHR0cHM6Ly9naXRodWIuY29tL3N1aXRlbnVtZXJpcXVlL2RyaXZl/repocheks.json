@@ -2,7 +2,7 @@
   "repository": "suitenumerique/drive",
   "url": "https://github.com/suitenumerique/drive",
   "branch": "main",
-  "scan_date": "2026-12-08T08:42:29.039Z",
+  "scan_date": "2026-12-09T08:02:08.683Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -43,7 +43,7 @@
   "ui_components": [
     {
       "name": "@gouvfr-lasuite/ui-components",
-      "spec": "2.0.0",
+      "spec": "2.0.1",
       "source": "src/frontend/apps/drive/package.json"
     }
   ],
@@ -57,15 +57,15 @@
       }
     },
     "node": {
-      "next": "15.5.27",
-      "typescript": "5.4.5",
+      "next": "15.5.29",
+      "typescript": "6.0.3",
       "bundler": {
         "name": "next",
-        "version": "15.5.27"
+        "version": "15.5.29"
       },
       "router": {
         "name": "next",
-        "version": "15.5.27"
+        "version": "15.5.29"
       },
       "package_manager": {
         "name": "yarn",
@@ -111,6 +111,6 @@
   "release": {
     "tag": "v1.1.1",
     "published_at": "2026-11-23T17:42:48Z",
-    "days": 14
+    "days": 15
   }
 }
