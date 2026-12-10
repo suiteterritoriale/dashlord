@@ -2,7 +2,7 @@
   "repository": "suitenumerique/meet",
   "url": "https://github.com/suitenumerique/meet",
   "branch": "main",
-  "scan_date": "2026-12-09T08:02:18.056Z",
+  "scan_date": "2026-12-10T11:37:22.525Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -90,7 +90,7 @@
       },
       {
         "dockerfile": "src/frontend/Dockerfile",
-        "image": "nginx/nginx-unprivileged:1.31.9-alpine3.24",
+        "image": "nginx/nginx-unprivileged:1.31.10-alpine3.24",
         "digest_pinned": false,
         "stage": "frontend-production"
       }
@@ -99,6 +99,6 @@
   "release": {
     "tag": "v1.39.0",
     "published_at": "2026-12-08T13:49:14Z",
-    "days": 0
+    "days": 1
   }
 }
