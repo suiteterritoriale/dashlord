@@ -2,7 +2,7 @@
   "repository": "suiteterritoriale/home",
   "url": "https://github.com/suiteterritoriale/home",
   "branch": "main",
-  "scan_date": "2026-12-10T11:37:30.549Z",
+  "scan_date": "2026-12-11T12:23:05.538Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -47,15 +47,15 @@
   "dependencies": {
     "python": null,
     "node": {
-      "next": "16.4.5",
+      "next": "16.5.0",
       "typescript": "5.9.2",
       "bundler": {
         "name": "next",
-        "version": "16.4.5"
+        "version": "16.5.0"
       },
       "router": {
         "name": "next",
-        "version": "16.4.5"
+        "version": "16.5.0"
       },
       "package_manager": {
         "name": "npm",

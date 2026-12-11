@@ -2,7 +2,7 @@
   "repository": "suitenumerique/drive",
   "url": "https://github.com/suitenumerique/drive",
   "branch": "main",
-  "scan_date": "2026-12-10T11:37:15.924Z",
+  "scan_date": "2026-12-11T12:22:53.964Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -12,7 +12,7 @@
     "dockerfile": "Dockerfile",
     "runtime": {
       "language": "python",
-      "version": "3.13.17",
+      "version": "3.13.18",
       "strategy": "python-base-image",
       "source": "Dockerfile"
     },
@@ -84,7 +84,7 @@
       },
       {
         "dockerfile": "Dockerfile",
-        "image": "python:3.13.17-alpine",
+        "image": "python:3.13.18-alpine",
         "digest_pinned": false,
         "stage": "base"
       },
@@ -111,6 +111,6 @@
   "release": {
     "tag": "v1.1.1",
     "published_at": "2026-11-23T17:42:48Z",
-    "days": 16
+    "days": 17
   }
 }
