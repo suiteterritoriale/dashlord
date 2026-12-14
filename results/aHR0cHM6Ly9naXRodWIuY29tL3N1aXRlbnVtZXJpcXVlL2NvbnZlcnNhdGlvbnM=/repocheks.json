@@ -2,7 +2,7 @@
   "repository": "suitenumerique/conversations",
   "url": "https://github.com/suitenumerique/conversations",
   "branch": "main",
-  "scan_date": "2026-12-13T10:21:18.862Z",
+  "scan_date": "2026-12-14T11:05:09.660Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -12,7 +12,7 @@
     "dockerfile": "Dockerfile",
     "runtime": {
       "language": "python",
-      "version": "3.14.6",
+      "version": "3.14.10",
       "strategy": "python-base-image",
       "source": "Dockerfile"
     },
@@ -59,7 +59,7 @@
   ],
   "dependencies": {
     "python": {
-      "django": "5.2.18",
+      "django": "5.2.20",
       "django-lasuite": "1.0.0",
       "package_manager": {
         "name": "uv",
@@ -88,7 +88,7 @@
     "images": [
       {
         "dockerfile": "Dockerfile",
-        "image": "python:3.14.6-alpine",
+        "image": "python:3.14.10-alpine",
         "digest_pinned": false,
         "stage": "base"
       },
@@ -115,6 +115,6 @@
   "release": {
     "tag": "v0.0.31",
     "published_at": "2026-12-01T21:08:42Z",
-    "days": 11
+    "days": 12
   }
 }
