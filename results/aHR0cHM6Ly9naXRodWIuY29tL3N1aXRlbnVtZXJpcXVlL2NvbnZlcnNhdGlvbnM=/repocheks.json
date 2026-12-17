@@ -2,7 +2,7 @@
   "repository": "suitenumerique/conversations",
   "url": "https://github.com/suitenumerique/conversations",
   "branch": "main",
-  "scan_date": "2026-12-16T10:21:19.133Z",
+  "scan_date": "2026-12-17T03:34:55.530Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -42,18 +42,13 @@
   },
   "ui_components": [
     {
-      "name": "@gouvfr-lasuite/cunningham-react",
-      "spec": "4.4.0",
+      "name": "@gouvfr-lasuite/ui-components",
+      "spec": "2.0.1",
       "source": "src/frontend/apps/conversations/package.json"
     },
     {
-      "name": "@gouvfr-lasuite/cunningham-tokens",
-      "spec": "^3.1.0",
-      "source": "src/frontend/apps/conversations/package.json"
-    },
-    {
-      "name": "@gouvfr-lasuite/ui-kit",
-      "spec": "0.28.1",
+      "name": "@gouvfr-lasuite/ui-tokens",
+      "spec": "3.2.1",
       "source": "src/frontend/apps/conversations/package.json"
     }
   ],
@@ -115,6 +110,6 @@
   "release": {
     "tag": "v0.0.32",
     "published_at": "2026-12-14T19:05:20Z",
-    "days": 1
+    "days": 2
   }
 }
