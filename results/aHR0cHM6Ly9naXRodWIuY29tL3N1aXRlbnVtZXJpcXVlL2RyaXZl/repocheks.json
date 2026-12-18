@@ -2,7 +2,7 @@
   "repository": "suitenumerique/drive",
   "url": "https://github.com/suitenumerique/drive",
   "branch": "main",
-  "scan_date": "2026-12-17T03:34:52.901Z",
+  "scan_date": "2026-12-18T02:49:15.299Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -111,6 +111,6 @@
   "release": {
     "tag": "v1.3.0",
     "published_at": "2026-12-14T21:11:10Z",
-    "days": 2
+    "days": 3
   }
 }

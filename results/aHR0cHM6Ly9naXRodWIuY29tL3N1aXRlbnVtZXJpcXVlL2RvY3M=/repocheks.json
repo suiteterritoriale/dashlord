@@ -2,7 +2,7 @@
   "repository": "suitenumerique/docs",
   "url": "https://github.com/suitenumerique/docs",
   "branch": "main",
-  "scan_date": "2026-12-17T03:34:57.067Z",
+  "scan_date": "2026-12-18T02:49:19.192Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -12,7 +12,7 @@
     "dockerfile": "Dockerfile",
     "runtime": {
       "language": "python",
-      "version": "3.14.8",
+      "version": "3.14.11",
       "strategy": "python-base-image",
       "source": "Dockerfile"
     },
@@ -58,7 +58,7 @@
       "django-lasuite": "1.2.0",
       "package_manager": {
         "name": "uv",
-        "version": "0.13.4"
+        "version": "0.13.17"
       }
     },
     "node": {
@@ -83,13 +83,13 @@
     "images": [
       {
         "dockerfile": "Dockerfile",
-        "image": "ghcr.io/astral-sh/uv:0.13.4",
+        "image": "ghcr.io/astral-sh/uv:0.13.17",
         "digest_pinned": false,
         "stage": "uv"
       },
       {
         "dockerfile": "Dockerfile",
-        "image": "python:3.14.8-alpine",
+        "image": "python:3.14.11-alpine3.24",
         "digest_pinned": false,
         "stage": "base"
       },
@@ -114,8 +114,8 @@
     ]
   },
   "release": {
-    "tag": "v6.1.1",
-    "published_at": "2026-11-26T19:08:39Z",
-    "days": 20
+    "tag": "v6.2.0",
+    "published_at": "2026-12-17T19:26:14Z",
+    "days": 0
   }
 }
