@@ -31,7 +31,7 @@
       "repository": "suitenumerique/messages",
       "url": "https://github.com/suitenumerique/messages",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:12.728Z",
+      "scan_date": "2026-12-19T02:45:54.918Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -146,7 +146,7 @@
       "release": {
         "tag": "v0.10.0",
         "published_at": "2026-09-29T13:14:21Z",
-        "days": 79
+        "days": 80
       }
     },
     "summary": {}
@@ -183,7 +183,7 @@
       "repository": "suitenumerique/calendars",
       "url": "https://github.com/suitenumerique/calendars",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:14.203Z",
+      "scan_date": "2026-12-19T02:45:56.722Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -297,7 +297,7 @@
       "release": {
         "tag": "v0.2.0",
         "published_at": "2026-11-12T16:31:19Z",
-        "days": 35
+        "days": 36
       }
     },
     "summary": {}
@@ -334,7 +334,7 @@
       "repository": "suitenumerique/drive",
       "url": "https://github.com/suitenumerique/drive",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:15.299Z",
+      "scan_date": "2026-12-19T02:45:58.038Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -382,7 +382,7 @@
       "dependencies": {
         "python": {
           "django": "5.2.20",
-          "django-lasuite": "1.0.0",
+          "django-lasuite": "1.4.0",
           "package_manager": {
             "name": "uv",
             "version": "0.13.4"
@@ -443,7 +443,7 @@
       "release": {
         "tag": "v1.3.0",
         "published_at": "2026-12-14T21:11:10Z",
-        "days": 3
+        "days": 4
       }
     },
     "summary": {}
@@ -480,7 +480,7 @@
       "repository": "suitenumerique/transfers",
       "url": "https://github.com/suitenumerique/transfers",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:15.897Z",
+      "scan_date": "2026-12-19T02:45:58.838Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -606,7 +606,7 @@
       "release": {
         "tag": "v0.7.0",
         "published_at": "2026-12-17T11:53:11Z",
-        "days": 0
+        "days": 1
       }
     },
     "summary": {}
@@ -643,7 +643,7 @@
       "repository": "suiteterritoriale/deploycenter",
       "url": "https://github.com/suiteterritoriale/deploycenter",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:16.479Z",
+      "scan_date": "2026-12-19T02:45:59.572Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -806,7 +806,7 @@
       "repository": "suitenumerique/file-scanner",
       "url": "https://github.com/suitenumerique/file-scanner",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:16.920Z",
+      "scan_date": "2026-12-19T02:46:00.161Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -870,7 +870,7 @@
       "release": {
         "tag": "v0.6.0",
         "published_at": "2026-12-02T10:13:32Z",
-        "days": 15
+        "days": 16
       }
     },
     "summary": {}
@@ -907,7 +907,7 @@
       "repository": "suitenumerique/conversations",
       "url": "https://github.com/suitenumerique/conversations",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:17.718Z",
+      "scan_date": "2026-12-19T02:46:01.169Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1015,7 +1015,7 @@
       "release": {
         "tag": "v0.0.32",
         "published_at": "2026-12-14T19:05:20Z",
-        "days": 3
+        "days": 4
       }
     },
     "summary": {}
@@ -1052,7 +1052,7 @@
       "repository": "suitenumerique/docs",
       "url": "https://github.com/suitenumerique/docs",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:19.192Z",
+      "scan_date": "2026-12-19T02:46:03.022Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1166,7 +1166,7 @@
       "release": {
         "tag": "v6.2.0",
         "published_at": "2026-12-17T19:26:14Z",
-        "days": 0
+        "days": 1
       }
     },
     "summary": {}
@@ -1203,7 +1203,7 @@
       "repository": "suitenumerique/meet",
       "url": "https://github.com/suitenumerique/meet",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:20.567Z",
+      "scan_date": "2026-12-19T02:46:04.869Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1244,8 +1244,8 @@
       "ui_components": null,
       "dependencies": {
         "python": {
-          "django": "5.2.20",
-          "django-lasuite": "1.0.0",
+          "django": "6.1.4",
+          "django-lasuite": "1.4.0",
           "package_manager": {
             "name": "uv",
             "version": "0.13.4"
@@ -1300,7 +1300,7 @@
       "release": {
         "tag": "v1.41.0",
         "published_at": "2026-12-17T10:18:41Z",
-        "days": 0
+        "days": 1
       }
     },
     "summary": {}
@@ -1337,7 +1337,7 @@
       "repository": "suitenumerique/projects",
       "url": "https://github.com/suitenumerique/projects",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:21.528Z",
+      "scan_date": "2026-12-19T02:46:05.991Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1414,7 +1414,7 @@
       "release": {
         "tag": "v1.4.0",
         "published_at": "2026-11-26T20:17:22Z",
-        "days": 21
+        "days": 22
       }
     },
     "summary": {}
@@ -1451,7 +1451,7 @@
       "repository": "suiteterritoriale/home",
       "url": "https://github.com/suiteterritoriale/home",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:24.901Z",
+      "scan_date": "2026-12-19T02:46:09.618Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1461,7 +1461,7 @@
         "dockerfile": "Dockerfile",
         "runtime": {
           "language": "node",
-          "version": "24.22.3",
+          "version": "26.15.1",
           "strategy": "node-base-image",
           "source": "Dockerfile"
         },
@@ -1517,7 +1517,7 @@
         "images": [
           {
             "dockerfile": "Dockerfile",
-            "image": "node:24.22.3-slim",
+            "image": "node:26.15.1-slim",
             "digest_pinned": false,
             "stage": "runtime-dev"
           }
@@ -1563,7 +1563,7 @@
       "repository": "suiteterritoriale/helpcenter",
       "url": "https://github.com/suiteterritoriale/helpcenter",
       "branch": "main",
-      "scan_date": "2026-12-18T02:49:25.321Z",
+      "scan_date": "2026-12-19T02:46:10.303Z",
       "error": null,
       "security_md": {
         "present": true,
