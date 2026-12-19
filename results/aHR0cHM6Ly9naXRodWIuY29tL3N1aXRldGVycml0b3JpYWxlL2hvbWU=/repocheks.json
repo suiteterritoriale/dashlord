@@ -2,7 +2,7 @@
   "repository": "suiteterritoriale/home",
   "url": "https://github.com/suiteterritoriale/home",
   "branch": "main",
-  "scan_date": "2026-12-18T02:49:24.901Z",
+  "scan_date": "2026-12-19T02:46:09.618Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -12,7 +12,7 @@
     "dockerfile": "Dockerfile",
     "runtime": {
       "language": "node",
-      "version": "24.22.3",
+      "version": "26.15.1",
       "strategy": "node-base-image",
       "source": "Dockerfile"
     },
@@ -68,7 +68,7 @@
     "images": [
       {
         "dockerfile": "Dockerfile",
-        "image": "node:24.22.3-slim",
+        "image": "node:26.15.1-slim",
         "digest_pinned": false,
         "stage": "runtime-dev"
       }
