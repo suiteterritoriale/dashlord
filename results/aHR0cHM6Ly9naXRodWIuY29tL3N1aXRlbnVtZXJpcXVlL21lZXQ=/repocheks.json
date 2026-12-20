@@ -2,7 +2,7 @@
   "repository": "suitenumerique/meet",
   "url": "https://github.com/suitenumerique/meet",
   "branch": "main",
-  "scan_date": "2026-12-19T02:46:04.869Z",
+  "scan_date": "2026-12-20T02:27:46.224Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -47,7 +47,7 @@
       "django-lasuite": "1.4.0",
       "package_manager": {
         "name": "uv",
-        "version": "0.13.4"
+        "version": "0.13.9"
       }
     },
     "node": {
@@ -99,6 +99,6 @@
   "release": {
     "tag": "v1.41.0",
     "published_at": "2026-12-17T10:18:41Z",
-    "days": 1
+    "days": 2
   }
 }
