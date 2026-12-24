@@ -2,7 +2,7 @@
   "repository": "suitenumerique/meet",
   "url": "https://github.com/suitenumerique/meet",
   "branch": "main",
-  "scan_date": "2026-12-23T03:42:36.593Z",
+  "scan_date": "2026-12-24T03:45:53.417Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -12,7 +12,7 @@
     "dockerfile": "Dockerfile",
     "runtime": {
       "language": "python",
-      "version": "3.13.16",
+      "version": "3.15.2",
       "strategy": "python-base-image",
       "source": "Dockerfile"
     },
@@ -72,7 +72,7 @@
     "images": [
       {
         "dockerfile": "Dockerfile",
-        "image": "python:3.13.16-alpine3.24",
+        "image": "python:3.15.2-alpine3.24",
         "digest_pinned": false,
         "stage": "base"
       },
@@ -97,8 +97,8 @@
     ]
   },
   "release": {
-    "tag": "v1.41.0",
-    "published_at": "2026-12-17T10:18:41Z",
-    "days": 5
+    "tag": "v1.42.0",
+    "published_at": "2026-12-23T21:27:34Z",
+    "days": 0
   }
 }
