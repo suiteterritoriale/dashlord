@@ -2,7 +2,7 @@
   "repository": "suitenumerique/docs",
   "url": "https://github.com/suitenumerique/docs",
   "branch": "main",
-  "scan_date": "2026-12-25T03:29:24.297Z",
+  "scan_date": "2026-12-26T03:28:20.251Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -116,6 +116,6 @@
   "release": {
     "tag": "v6.2.0",
     "published_at": "2026-12-17T19:26:14Z",
-    "days": 7
+    "days": 8
   }
 }
