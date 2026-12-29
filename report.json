@@ -31,7 +31,7 @@
       "repository": "suitenumerique/messages",
       "url": "https://github.com/suitenumerique/messages",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:46.640Z",
+      "scan_date": "2026-12-29T05:00:13.458Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -146,7 +146,7 @@
       "release": {
         "tag": "v0.10.0",
         "published_at": "2026-09-29T13:14:21Z",
-        "days": 89
+        "days": 90
       }
     },
     "summary": {}
@@ -183,7 +183,7 @@
       "repository": "suitenumerique/calendars",
       "url": "https://github.com/suitenumerique/calendars",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:48.690Z",
+      "scan_date": "2026-12-29T05:00:14.723Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -297,7 +297,7 @@
       "release": {
         "tag": "v0.2.0",
         "published_at": "2026-11-12T16:31:19Z",
-        "days": 45
+        "days": 46
       }
     },
     "summary": {}
@@ -334,7 +334,7 @@
       "repository": "suitenumerique/drive",
       "url": "https://github.com/suitenumerique/drive",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:49.997Z",
+      "scan_date": "2026-12-29T05:00:15.757Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -443,7 +443,7 @@
       "release": {
         "tag": "v1.4.0",
         "published_at": "2026-12-21T20:01:07Z",
-        "days": 6
+        "days": 7
       }
     },
     "summary": {}
@@ -480,7 +480,7 @@
       "repository": "suitenumerique/transfers",
       "url": "https://github.com/suitenumerique/transfers",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:50.711Z",
+      "scan_date": "2026-12-29T05:00:16.335Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -606,7 +606,7 @@
       "release": {
         "tag": "v0.7.0",
         "published_at": "2026-12-17T11:53:11Z",
-        "days": 10
+        "days": 11
       }
     },
     "summary": {}
@@ -643,7 +643,7 @@
       "repository": "suiteterritoriale/deploycenter",
       "url": "https://github.com/suiteterritoriale/deploycenter",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:51.565Z",
+      "scan_date": "2026-12-29T05:00:16.936Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -806,7 +806,7 @@
       "repository": "suitenumerique/file-scanner",
       "url": "https://github.com/suitenumerique/file-scanner",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:52.138Z",
+      "scan_date": "2026-12-29T05:00:17.371Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -870,7 +870,7 @@
       "release": {
         "tag": "v0.6.0",
         "published_at": "2026-12-02T10:13:32Z",
-        "days": 25
+        "days": 26
       }
     },
     "summary": {}
@@ -907,7 +907,7 @@
       "repository": "suitenumerique/conversations",
       "url": "https://github.com/suitenumerique/conversations",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:53.138Z",
+      "scan_date": "2026-12-29T05:00:18.365Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1015,7 +1015,7 @@
       "release": {
         "tag": "v0.0.32",
         "published_at": "2026-12-14T19:05:20Z",
-        "days": 13
+        "days": 14
       }
     },
     "summary": {}
@@ -1052,7 +1052,7 @@
       "repository": "suitenumerique/docs",
       "url": "https://github.com/suitenumerique/docs",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:55.339Z",
+      "scan_date": "2026-12-29T05:00:19.848Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1166,7 +1166,7 @@
       "release": {
         "tag": "v6.2.0",
         "published_at": "2026-12-17T19:26:14Z",
-        "days": 10
+        "days": 11
       }
     },
     "summary": {}
@@ -1203,7 +1203,7 @@
       "repository": "suitenumerique/meet",
       "url": "https://github.com/suitenumerique/meet",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:57.351Z",
+      "scan_date": "2026-12-29T05:00:21.392Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1300,7 +1300,7 @@
       "release": {
         "tag": "v1.42.0",
         "published_at": "2026-12-23T21:27:34Z",
-        "days": 4
+        "days": 5
       }
     },
     "summary": {}
@@ -1337,7 +1337,7 @@
       "repository": "suitenumerique/projects",
       "url": "https://github.com/suitenumerique/projects",
       "branch": "main",
-      "scan_date": "2026-12-28T03:28:58.530Z",
+      "scan_date": "2026-12-29T05:00:22.273Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1414,7 +1414,7 @@
       "release": {
         "tag": "v1.4.0",
         "published_at": "2026-11-26T20:17:22Z",
-        "days": 31
+        "days": 32
       }
     },
     "summary": {}
@@ -1451,7 +1451,7 @@
       "repository": "suiteterritoriale/home",
       "url": "https://github.com/suiteterritoriale/home",
       "branch": "main",
-      "scan_date": "2026-12-28T03:29:02.646Z",
+      "scan_date": "2026-12-29T05:00:26.250Z",
       "error": null,
       "security_md": {
         "present": true,
@@ -1563,7 +1563,7 @@
       "repository": "suiteterritoriale/helpcenter",
       "url": "https://github.com/suiteterritoriale/helpcenter",
       "branch": "main",
-      "scan_date": "2026-12-28T03:29:03.165Z",
+      "scan_date": "2026-12-29T05:00:26.687Z",
       "error": null,
       "security_md": {
         "present": true,
