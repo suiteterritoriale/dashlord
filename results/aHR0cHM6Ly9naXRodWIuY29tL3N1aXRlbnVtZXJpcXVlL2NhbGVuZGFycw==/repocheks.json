@@ -2,7 +2,7 @@
   "repository": "suitenumerique/calendars",
   "url": "https://github.com/suitenumerique/calendars",
   "branch": "main",
-  "scan_date": "2026-12-29T05:00:14.723Z",
+  "scan_date": "2026-12-30T03:49:33.631Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -69,7 +69,7 @@
     },
     "node": {
       "next": null,
-      "typescript": "5.9.3",
+      "typescript": "6.0.3",
       "bundler": {
         "name": "vite",
         "version": "8.1.6"
@@ -116,6 +116,6 @@
   "release": {
     "tag": "v0.2.0",
     "published_at": "2026-11-12T16:31:19Z",
-    "days": 46
+    "days": 47
   }
 }
