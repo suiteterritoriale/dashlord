@@ -2,7 +2,7 @@
   "repository": "suitenumerique/meet",
   "url": "https://github.com/suitenumerique/meet",
   "branch": "main",
-  "scan_date": "2026-12-30T03:49:40.272Z",
+  "scan_date": "2026-12-31T03:56:14.176Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -99,6 +99,6 @@
   "release": {
     "tag": "v1.42.0",
     "published_at": "2026-12-23T21:27:34Z",
-    "days": 6
+    "days": 7
   }
 }

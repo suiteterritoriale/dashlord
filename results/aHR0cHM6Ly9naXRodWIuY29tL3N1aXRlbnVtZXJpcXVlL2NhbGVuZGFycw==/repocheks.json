@@ -2,7 +2,7 @@
   "repository": "suitenumerique/calendars",
   "url": "https://github.com/suitenumerique/calendars",
   "branch": "main",
-  "scan_date": "2026-12-30T03:49:33.631Z",
+  "scan_date": "2026-12-31T03:56:06.072Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -116,6 +116,6 @@
   "release": {
     "tag": "v0.2.0",
     "published_at": "2026-11-12T16:31:19Z",
-    "days": 47
+    "days": 48
   }
 }
