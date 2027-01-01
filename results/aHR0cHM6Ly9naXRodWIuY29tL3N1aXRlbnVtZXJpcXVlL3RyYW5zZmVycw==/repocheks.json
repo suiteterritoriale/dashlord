@@ -2,7 +2,7 @@
   "repository": "suitenumerique/transfers",
   "url": "https://github.com/suitenumerique/transfers",
   "branch": "main",
-  "scan_date": "2026-12-31T03:56:08.099Z",
+  "scan_date": "2027-01-01T04:09:06.734Z",
   "error": null,
   "security_md": {
     "present": true,
@@ -128,6 +128,6 @@
   "release": {
     "tag": "v0.7.0",
     "published_at": "2026-12-17T11:53:11Z",
-    "days": 13
+    "days": 14
   }
 }
